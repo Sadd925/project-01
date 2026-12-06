@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>编程学习日记</title>
+  </head>
+  <body>
+    <div class="box1">
+      <div class="title1">就在这里超越极限</div>
+      <div class="search1">
+        <input class="input1" type="text" placeholder="黑色暴牛" />
+        <div class="button1">add to do</div>
+      </div>
+      <div class="item1 special1">
+        <div class="组合1">
+          <input type="checkbox" />
+          <div class="name1">阿斯塔</div>
+        </div>
+        <div class="delet1">删除</div>
+      </div>
+      <div class="item1">
+        <div class="组合1">
+          <input type="checkbox" />
+          <div class="name1">夜见团长</div>
+        </div>
+        <div class="delet1">删除</div>
+      </div>
+      <div class="item1">
+        <div class="组合1">
+          <input type="checkbox" />
+          <div class="name1">诺利亚</div>
+        </div>
+        <div class="delet1">删除</div>
+      </div>
+    </div>
+
+    <style>
+      .special1 {
+        text-decoration: line-through;
+        opacity: 0.4;
+      }
+      .input1 {
+        border: 1px solid #dfe1e5;
+        outline: none;
+        width: 65%;
+        height: 50px;
+        border-radius: 40px 0 0 40px;
+        padding-left: 5px;
+      }
+      .search1 {
+        display: flex;
+        align-items: center;
+        margin-top: 20px;
+        margin-left: 30px;
+        margin-bottom: 40px;
+      }
+      body {
+        background: linear-gradient(
+          to right,
+          rgb(80, 130, 230),
+          rgb(130, 90, 230)
+        );
+      }
+      .box1 {
+        width: 98%;
+        height: 500px;
+        background-color: #ffff;
+        border-radius: 5px;
+        margin-top: 40px;
+        margin-left: 1%;
+        padding-top: 20px;
+        box-sizing: border-box;
+      }
+      .title1 {
+        font-size: 30px;
+        font-weight: 700px;
+        text-align: center;
+      }
+      .button1 {
+        height: 50px;
+        width: 80px;
+        background: linear-gradient(
+          to right,
+          rgb(80, 130, 230),
+          rgb(130, 90, 230)
+        );
+        border-radius: 0 40px 40px 0;
+        text-align: center;
+        color: #ffff;
+        line-height: 50px;
+        cursor: pointer;
+        user-select: none;
+      }
+      .item1 {
+        display: flex;
+        box-sizing: border-box;
+        width: 80%;
+        height: 50px;
+        margin: 8px auto;
+        padding: 16px;
+        border-radius: 20px;
+        box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 20px;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .组合1 {
+        display: flex;
+      }
+      .delet1 {
+        color: red;
+      }
+    </style>
+  </body>
+</html>
